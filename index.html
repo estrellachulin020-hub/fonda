@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fonda el Valedor</title>
+
+<style>
+body{
+    background-color: #0d0d0d;
+    font-family: Arial;
+    color: white;
+    margin: 0;
+}
+
+.contenedor{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    padding: 40px;
+}
+
+header{
+    text-align: center;
+    padding: 20px;
+}
+
+h1, h2{
+    color: #f4c430;
+    margin: 10px 0;
+}
+
+.flyer{
+    width: 100%;
+    border-radius: 25px;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+.menu-item{
+    margin-bottom: 25px; 
+}
+
+.menu-item a{
+    text-decoration: none;
+    background-color: #8B0000;
+    color: white;
+    border-radius: 20px;
+    padding: 15px;
+    border: 3px solid #f4c430;
+    display: block;
+    transition: 0.3s;
+}
+
+.menu-item a:hover{
+    background-color: #f57c00;
+    transform: scale(1.04);
+}
+
+.menu-item img{
+    width: 160px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-right: 20px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.nombre{
+    font-weight: bold;
+    font-size: 22px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+
+.boton-home{
+    display:inline-block;
+    background-color:#FFD700;
+    color:#4A2511;
+    padding:10px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-bottom: 20px;
+}
+
+.boton-home:hover{
+    background-color:white;
+    color:#4A2511;
+}
+
+
+@media(max-width:900px){
+    .contenedor{
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>FONDA EL VALEDOR</h1>
+<h2>"El sabor original de Yucatán"</h2>
+</header>
+
+<div class="contenedor">
+
+<div class="menu">
+<h2>MENÚ</h2>
+
+<a href="contactanos.html" class="boton-home">Contáctanos</a>
+
+<ul>
+
+<li class="menu-item">
+<a href="receta1.1.html">
+<img src="cochinita1.jpg">
+<div class="nombre">Cochinita Pibil</div>
+</a>
+</li>
+
+<li class="menu-item">
+<a href="receta2.2.html">
+<img src="tamalescolados.jpg">
+<div class="nombre">Tamales Colados</div>
+</a>
+</li>
+
+<li class="menu-item">
+<a href="receta3.3.html">
+<img src="rellenonegro.jpg">
+<div class="nombre">Relleno Negro</div>
+</a>
+</li>
+
+<li class="menu-item">
+<a href="receta4.4.html">
+<img src="papadzules.jpg">
+<div class="nombre">Papadzules</div>
+</a>
+</li>
+
+<li class="menu-item">
+<a href="receta5.5.html">
+<img src="quesorelleno.jpg">
+<div class="nombre">Queso Relleno</div>
+</a>
+</li>
+
+</ul>
+</div>
+
+<div class="imagen">
+<img src="flyer1.jpg" class="flyer">
+</div>
+
+</div>
+
+</body>
+</html>
